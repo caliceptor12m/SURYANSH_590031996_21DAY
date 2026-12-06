@@ -1,46 +1,33 @@
-# SURYANSH_590031996_21DAY
-# 🚀 21-Day Python Challenge
+# 21-Day Python Challenge
 
-![Challenge Banner](https://via.placeholder.com/800x200.png?text=21-Day+Python+Challenge&bg=000000&textColor=ffffff)
+- **Student Name:** Suryansh Kumar Dubey
+- **SAP ID:** 590031996
+- **GitHub:** [caliceptor12m/SURYANSH_590031996_21DAY](https://github.com/caliceptor12m/SURYANSH_590031996_21DAY)
+- **Total Notebooks:** 21 (`Day_01.ipynb` – `Day_21.ipynb`)
+- **Total Verified Exercises:** 189 (9 per notebook)
 
-> *Consistent daily action over 21 days to build Python proficiency, automate workflows, and ship projects.*
+## Daily Summary
 
-## 📌 Overview
-Welcome to my 21-Day Python Challenge repository! Over the next three weeks, this repo will serve as my daily log, codebase, and public accountability tracker as I level up my Python skills. 
-
-## 🎯 Objectives
-* **Consistency:** Write Python code or complete a learning milestone every single day.
-* **Skill Building:** Deepen my practical knowledge in core Python, object-oriented programming, and data handling.
-* **Documentation:** Practice clear, daily documentation of my scripts, algorithmic challenges, and solutions.
-
-## 🛠️ Tech Stack & Tools
-* **Language:** Python 3.x
-* **Libraries/Packages:** [e.g., Pandas, Requests, NumPy, Matplotlib]
-* **Environment:** Git, GitHub, VS Code / Jupyter Notebooks
-* **Testing:** `pytest` / `unittest`
-
----
-
-## 📅 The Daily Log
-
-*This table tracks my daily progress. Click on the links to view the Python scripts and notes for each specific day.*
-
-| Day | Date | Focus / Project Name | Key Learnings & Notes | Link |
-|:---:|:-----|:---------------------|:----------------------|:-----|
-| **01** | *Aug 08* | Project Setup & Data Structures | Set up the virtual environment, reviewed lists, dictionaries, and list comprehensions. | [View](./day-01) |
-| **02** | *Aug 09* | File I/O & CSV Handling | Built a script to parse and analyze economic data files. | [View](./day-02) |
-| **03** | *Aug 10* | *Coming soon...* | | |
-| **04** | *Aug 11* | *Coming soon...* | | |
-| **05** | *Aug 12* | *Coming soon...* | | |
-*(Add rows up to Day 21 as you progress)*
-
----
-
-## 🚀 How to Run Locally
-
-If you'd like to run these Python scripts on your local machine, follow these steps:
-
-1. **Clone this repository:**
-   ```bash
-   git clone [https://github.com/YourUsername/21-day-python-challenge.git](https://github.com/YourUsername/21-day-python-challenge.git)
-   cd 21-day-python-challenge
+| Day | Topic | Notebook | Exercises |
+| :---: | :--- | :--- | :---: |
+| Day 01 | Python Basics — Variables, Data Types & Operators | [Day_01.ipynb](./Day_01.ipynb) | 9 |
+| Day 02 | Strings & String Manipulation | [Day_02.ipynb](./Day_02.ipynb) | 9 |
+| Day 03 | Numbers, Operators & Math | [Day_03.ipynb](./Day_03.ipynb) | 9 |
+| Day 04 | Lists, Tuples & Sets (Collections) | [Day_04.ipynb](./Day_04.ipynb) | 9 |
+| Day 05 | Dictionaries & Data Structures | [Day_05.ipynb](./Day_05.ipynb) | 9 |
+| Day 06 | Conditional Statements | [Day_06.ipynb](./Day_06.ipynb) | 9 |
+| Day 07 | For Loops & Iteration | [Day_07.ipynb](./Day_07.ipynb) | 9 |
+| Day 08 | While Loops & Control Flow | [Day_08.ipynb](./Day_08.ipynb) | 9 |
+| Day 09 | Functions & Parameters | [Day_09.ipynb](./Day_09.ipynb) | 9 |
+| Day 10 | Functions with Collections | [Day_10.ipynb](./Day_10.ipynb) | 9 |
+| Day 11 | Function Scope & Return Values | [Day_11.ipynb](./Day_11.ipynb) | 9 |
+| Day 12 | Lambda Functions & Comprehensions | [Day_12.ipynb](./Day_12.ipynb) | 9 |
+| Day 13 | Nested Loops & Matrices | [Day_13.ipynb](./Day_13.ipynb) | 9 |
+| Day 14 | Validation with Control Flow | [Day_14.ipynb](./Day_14.ipynb) | 9 |
+| Day 15 | Built-in Modules & Exception Handling | [Day_15.ipynb](./Day_15.ipynb) | 9 |
+| Day 16 | Text Processing Programs | [Day_16.ipynb](./Day_16.ipynb) | 9 |
+| Day 17 | Number Algorithms & Math Problems | [Day_17.ipynb](./Day_17.ipynb) | 9 |
+| Day 18 | Data Processing & Aggregation | [Day_18.ipynb](./Day_18.ipynb) | 9 |
+| Day 19 | Menu-Style Programs & Mini Apps | [Day_19.ipynb](./Day_19.ipynb) | 9 |
+| Day 20 | Integrated Practice Problems | [Day_20.ipynb](./Day_20.ipynb) | 9 |
+| Day 21 | Final Review & Capstone Practice | [Day_21.ipynb](./Day_21.ipynb) | 9 |
